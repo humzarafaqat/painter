@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/painter/static/css/main.31d6cfe0.css",
+    "main.js": "/painter/static/js/main.f970845c.js",
+    "static/js/453.0f81baed.chunk.js": "/painter/static/js/453.0f81baed.chunk.js",
+    "index.html": "/painter/index.html",
+    "main.f970845c.js.map": "/painter/static/js/main.f970845c.js.map",
+    "453.0f81baed.chunk.js.map": "/painter/static/js/453.0f81baed.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31d6cfe0.css",
+    "static/js/main.f970845c.js"
+  ]
+}
